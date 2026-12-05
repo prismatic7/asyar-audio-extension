@@ -1,0 +1,19 @@
+{
+  "name": "@prismatic7/asyar-plugin-audio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/worker.js",
+  "scripts": {
+    "build": "vite build",
+    "validate": "asyar validate",
+    "validate:all": "npm run build && npm run validate",
+    "link": "asyar link",
+    "publish": "asyar publish"
+  },
+  "devDependencies": {
+    "asyar-sdk": "^4.20.0",
+    "typescript": "^7.0.2",
+    "vite": "^6.4.6"
+  }
+}

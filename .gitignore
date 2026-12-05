@@ -1,0 +1,4 @@
+node_modules/
+dist/
+*.asyar
+.DS_Store

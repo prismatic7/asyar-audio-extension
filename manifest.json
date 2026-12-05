@@ -1,0 +1,99 @@
+{
+  "id": "com.prismatic7.audio",
+  "name": "Audio",
+  "version": "0.1.0",
+  "description": "Sound-design prep: inspect, resample, encode, measure and fold to mono.",
+  "author": "Chris Wenn",
+  "icon": "🎚",
+  "type": "extension",
+  "asyarSdk": "^4.20.0",
+  "category": "productivity",
+  "background": {
+    "main": "dist/worker.js"
+  },
+  "permissions": [
+    "shell:spawn"
+  ],
+  "permissionArgs": {
+    "shell:spawn": [
+      "sh"
+    ]
+  },
+  "commands": [
+    {
+      "id": "inspect",
+      "name": "Audio · Inspect",
+      "description": "Codec, sample rate, channels, duration and bitrate",
+      "icon": "🔍",
+      "mode": "background",
+      "arguments": [
+        {
+          "name": "file",
+          "type": "text",
+          "placeholder": "/absolute/path/to/file.wav",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "wav48",
+      "name": "Audio · WAV 48k",
+      "description": "Convert to 48 kHz 24-bit WAV",
+      "icon": "🎚",
+      "mode": "background",
+      "arguments": [
+        {
+          "name": "file",
+          "type": "text",
+          "placeholder": "/absolute/path/to/file.wav",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "mp3",
+      "name": "Audio · MP3",
+      "description": "Encode to MP3 VBR q2",
+      "icon": "🎵",
+      "mode": "background",
+      "arguments": [
+        {
+          "name": "file",
+          "type": "text",
+          "placeholder": "/absolute/path/to/file.wav",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "loudness",
+      "name": "Audio · Loudness",
+      "description": "Integrated loudness and true peak",
+      "icon": "📈",
+      "mode": "background",
+      "arguments": [
+        {
+          "name": "file",
+          "type": "text",
+          "placeholder": "/absolute/path/to/file.wav",
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "mono",
+      "name": "Audio · Mono",
+      "description": "Fold to mono at 48 kHz 24-bit WAV",
+      "icon": "1️⃣",
+      "mode": "background",
+      "arguments": [
+        {
+          "name": "file",
+          "type": "text",
+          "placeholder": "/absolute/path/to/file.wav",
+          "required": true
+        }
+      ]
+    }
+  ]
+}
